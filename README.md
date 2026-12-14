@@ -3,7 +3,7 @@
 ## Aspiring Software Developer
 
 * 🌍  I'm based in Boac, Marinduque, Philippines
-* 🖥️  See my portfolio at [github.com/melvine-p](https://github.com/melvine-p)
+* 🖥️  See my portfolio at [github.com/melvine-p]([https://github.com/melvine-p](https://github.com/melvine-p/My-Portfolio))
 * ✉️  You can contact me at [melvinetogado1@gmail.com](mailto:melvinetogado1@gmail.com)
 * 🎓  BS Computer Engineering (4th Year) at Marinduque State University
 
